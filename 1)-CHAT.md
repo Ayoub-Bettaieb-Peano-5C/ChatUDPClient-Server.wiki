@@ -7,3 +7,5 @@ I progetti che sono stati utilizzati per eseguire le modifiche sono state fornit
 In questa Wiki verrà descritta la prima modifica.
 
 **"Modificare Client per richiedere all'utente un "user name" affinchè possa essere inviato al server insieme ai messaggi"**
+
+
