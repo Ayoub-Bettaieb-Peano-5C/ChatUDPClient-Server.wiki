@@ -8,6 +8,8 @@ In questa Wiki verrà descritta la prima modifica.
 
 **"Modificare Client per richiedere all'utente un "user name" affinchè possa essere inviato al server insieme ai messaggi"**
 
-In questa modifica, molto semplicemente, bisognava richiedere all'utente, nel momento in cui volesse avviare una chat, l'username. 
+In questa modifica, molto semplicemente, bisognava richiedere all'utente, nel momento in cui volesse avviare una chat, l'username.
+Le modifiche che sono state presentate nel codice sono le seguenti:
+ 
 
 
