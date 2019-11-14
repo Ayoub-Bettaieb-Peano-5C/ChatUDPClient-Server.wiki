@@ -11,6 +11,8 @@ In questa Wiki verrà descritta la prima modifica.
 In questa modifica, molto semplicemente, bisognava richiedere all'utente, nel momento in cui volesse avviare una chat, l'username.
 
 Le modifiche che sono state presentate nel codice sono le seguenti:
+
+L'inserimento di un IF che serviva come controllo dell'username; semplicemente si inserisce la condizione per la quale si verifica se l'username è esistente o meno, se è vera allora avviene la comunicazione e si apre la chat, altrimenti la comunicazione fallisce.
  
 
 
