@@ -9,6 +9,7 @@ Dopo aver inviato un messaggio dopo un secondo accesso con lo stesso username ap
 La classe che invia gli ultimi 10 messaggi è il Server.
 Con l'implementazione di una LinkedList vengono memorizzati gli ultimi 10 messaggi da inviare al Client.
 E' stata utilizzata una LinkedList poichè molto piu' comoda rispetto alle altre liste per il nostro caso.
+
 _Dichiarazione della LinkedList:_
  
 _LinkedList <String> ultimi10messaggi = new LinkedList <String> ();_
