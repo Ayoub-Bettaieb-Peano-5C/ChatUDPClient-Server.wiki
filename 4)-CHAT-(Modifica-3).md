@@ -1,1 +1,2 @@
-Modifica 3
+Questa modifica è stata è stata implementata nel server poichè si volevano visualizzare gli ultimi 10 messaggi di un utente.
+Al momento dell'inserimento dell'username, se quest'ultimo aveva inviato dei messaggi durante un suo primo accesso, gli ultimi 10 di questi verranno visualizzati in ordine cronologico fino ad un massimo di 10. 
