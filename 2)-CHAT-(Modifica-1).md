@@ -12,7 +12,7 @@ In questa modifica, molto semplicemente, bisognava richiedere all'utente, nel mo
 
 Le modifiche che sono state presentate nel codice sono le seguenti:
 
-Lato Client : L'inserimento di un IF che serviva come controllo dell'username; semplicemente si inserisce la condizione per la quale si verifica se l'username è esistente o meno, se è vero allora avviene la comunicazione e si apre la chat, altrimenti la comunicazione fallisce. Nella console output, nel caso di utente accettato, l'username dovrà apparire prima del messaggio in questo modo:
+Lato Client : Abbiamo modificato la classe che contiene il thread _SendUserInput_ affinchè si potesse richiedere all'utente un username; Semplicemente dopo aver dichiarato una variabile **username** di tipo **String**, si stampa la richiesta e dopodichè si legge ciò che l'utente ha inserito. Se è corretto si procede con l'inizio della chat.
 
  
 
