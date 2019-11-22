@@ -12,7 +12,9 @@ E' stata utilizzata una LinkedList poichè molto piu' comoda rispetto alle altre
 
 _Dichiarazione della LinkedList:_
  
-_LinkedList <String> ultimi10messaggi = new LinkedList <String> ();_
+_LinkedList String ultimi10messaggi = new LinkedList String ();_
+
+Come ultimo step abbiamo inserito qualche condizione per gestire al meglio gli ultimi 10 messaggi.
 
  
  
