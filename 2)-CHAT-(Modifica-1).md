@@ -14,6 +14,8 @@ Le modifiche che sono state presentate nel codice sono le seguenti:
 
 Lato Client : Abbiamo modificato la classe che contiene il thread _SendUserInput_ affinchè si potesse richiedere all'utente un username; Semplicemente dopo aver dichiarato una variabile **username** di tipo **String**, si stampa la richiesta e dopodichè si legge ciò che l'utente ha inserito. Se è corretto si procede con l'inizio della chat.
 
+![](https://github.com/Ayoub-Bettaieb-Peano-5C/ChatUDPClient-Server/blob/master/Username.PNG)
  
 
 
+_Nota bene: L'implementazione di un username sarà modificata con l'aggiunta della GUI, per cui avrà piu' condizioni;_
