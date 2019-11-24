@@ -6,3 +6,6 @@ La GUI si presenta in questo modo:
 Sono stati implementati: un Panel, un Menu, un TextField, una TextArea e un Button.
 
 Attraverso il JMenuBar si accede alla voce Username, dopo aver cliccato si aprirà una finestra di dialogo che richiederà l'username che servirà per effettuare la comunicazione Client-Server.
+
+![](https://github.com/Ayoub-Bettaieb-Peano-5C/ChatUDPClient-Server/blob/master/GUIusername.PNG)
+
