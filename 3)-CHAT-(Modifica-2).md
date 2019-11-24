@@ -9,3 +9,7 @@ Attraverso il JMenuBar si accede alla voce Username, dopo aver cliccato si aprir
 
 ![](https://github.com/Ayoub-Bettaieb-Peano-5C/ChatUDPClient-Server/blob/master/GUIusername.PNG)
 
+L'username apparirà nell'area di chat, e quindi si potrà iniziare la comunicazione.
+
+Vengono stampati anche gli ultimi 10 messaggi inviati/ricevuti nel client.
+
